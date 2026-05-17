@@ -1,0 +1,26 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --primary: #3B82F6; --primary-dark: #1D4ED8;
+  --success: #10B981; --warning: #F59E0B; --danger: #EF4444; --critical: #7C3AED;
+  --bg: #0F172A; --surface: #1E293B; --surface2: #334155; --border: #475569;
+  --text: #F1F5F9; --text-muted: #94A3B8; --radius: 8px;
+}
+body { background: var(--bg); color: var(--text); font-family: 'Inter', system-ui, sans-serif; font-size: 14px; }
+.btn { display: inline-flex; align-items: center; gap: 6px; padding: 8px 16px; border-radius: var(--radius); font-size: 13px; font-weight: 500; cursor: pointer; border: none; transition: all .15s; }
+.btn-primary { background: var(--primary); color: #fff; }
+.btn-primary:hover { background: var(--primary-dark); }
+.btn-ghost { background: transparent; color: var(--text-muted); border: 1px solid var(--border); }
+.btn-ghost:hover { background: var(--surface2); color: var(--text); }
+.btn-danger { background: var(--danger); color: #fff; }
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 20px; }
+.badge { display: inline-block; padding: 2px 8px; border-radius: 20px; font-size: 11px; font-weight: 600; text-transform: uppercase; }
+.badge-running { background: rgba(16,185,129,.15); color: #10B981; }
+.badge-idle { background: rgba(148,163,184,.15); color: #94A3B8; }
+.badge-fault { background: rgba(239,68,68,.15); color: #EF4444; }
+.badge-high { background: rgba(239,68,68,.15); color: #EF4444; }
+.badge-critical { background: rgba(124,58,237,.15); color: #7C3AED; }
+.badge-medium { background: rgba(245,158,11,.15); color: #F59E0B; }
+.badge-low { background: rgba(148,163,184,.15); color: #94A3B8; }
+input, select { background: var(--surface2); border: 1px solid var(--border); color: var(--text); border-radius: var(--radius); padding: 8px 12px; font-size: 13px; width: 100%; }
+.form-group { display: flex; flex-direction: column; gap: 6px; }
+.form-group label { font-size: 12px; color: var(--text-muted); font-weight: 500; }
